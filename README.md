@@ -1,9 +1,6 @@
-# RAG Chatbot — Ask Your Documents
+# DocuMind
 
-A production-quality **Retrieval-Augmented Generation** web app that lets you upload PDF or text files and ask questions about them. Answers are grounded in your documents with real source citations.
-
-![RAG Chatbot Screenshot](docs/screenshot-placeholder.png)
-> _Screenshot placeholder — replace with your own after running locally_
+DocuMind is a document Q&A app built with React, FastAPI, and Claude. Upload a PDF or text file, ask a question, and see a streamed answer with citations to the document chunks used to generate it.
 
 ---
 
@@ -88,11 +85,12 @@ A production-quality **Retrieval-Augmented Generation** web app that lets you up
 ### 1 — Clone & set environment variables
 
 ```bash
-git clone https://github.com/yourname/rag-chatbot.git
-cd rag-chatbot
+git clone https://github.com/deepthimayi/DocuMind.git
+cd DocuMind
 
 cp .env.example .env
 # Edit .env and add your ANTHROPIC_API_KEY
+
 ```
 
 ### 2 — Start the backend
@@ -130,21 +128,6 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 2. Wait for "Document ready" — the file is chunked and indexed
 3. Type a question in the chat box and press Enter
 4. Read the streaming answer; click "N sources retrieved" to see citations
-
----
-
-## Docker Compose (one-command deploy)
-
-```bash
-cp .env.example .env
-# Add your ANTHROPIC_API_KEY to .env
-
-docker compose up --build
-```
-
-- Frontend: [http://localhost:5173](http://localhost:5173)
-- Backend API: [http://localhost:8000](http://localhost:8000)
-- API docs: [http://localhost:8000/docs](http://localhost:8000/docs)
 
 ---
 
